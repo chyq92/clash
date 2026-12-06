@@ -95,5 +95,7 @@ DST-PORT,123
 DOMAIN-KEYWORD,vscode
 DOMAIN,default.exp-tas.com
 
-# xmatters
+# hsbc
 DOMAIN,hsbc.hosted.xmatters.com
+DOMAIN,hsbcgroup.auth-eu.securid.com
+DOMAIN,res.res.res.res
