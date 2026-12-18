@@ -6,6 +6,7 @@ IP-CIDR,47.246.176.0/21,no-resolve
 IP-CIDR,47.251.0.0/17,no-resolve
 IP-CIDR,139.95.0.0/23,no-resolve
 IP-CIDR,139.95.4.0/23,no-resolve
+DOMAIN,global-iuni.checktrustworthiness.com
 
 # 爱快
 DOMAIN-SUFFIX,ikuai8.com
