@@ -101,3 +101,7 @@ DOMAIN,server.zgocloud.cc
 # vscode
 DOMAIN-KEYWORD,vscode
 DOMAIN,default.exp-tas.com
+
+
+DOMAIN,transcend-cdn.com
+DOMAIN,mobile.launchdarkly.com
