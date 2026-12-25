@@ -11,9 +11,10 @@ DOMAIN,alidns.aliyuncs.com
 
 # 电脑
 DOMAIN-SUFFIX,dell.com
+# DOMAIN-SUFFIX,hp.com
 DOMAIN-SUFFIX,intel.com
 DOMAIN-SUFFIX,mcafee.com
-# DOMAIN-SUFFIX,hp.com
+DOAMIN,tm-sdk.platinumai.net
 DOMAIN-SUFFIX,sony.com
 
 # 夸克
